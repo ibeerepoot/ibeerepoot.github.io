@@ -62,6 +62,28 @@
     "abstract": "Process mining is used to create transparency about organizational work by analyzing event data from business processes. Although such transparency is often assumed to be inherently beneficial, the dominant strand is that transparency is imposed “top-down”. Decision-makers and developers initiate and direct process mining initiatives, while those performing the work have hardly any say. This can be problematic, not least because transparency can lead to perceived surveillance, misrepresentation, and resistance on the side of workers. This paper foregrounds the role of transparency as a socio-technical phenomenon constructed through a series of decisions made at different stages of the process mining lifecycle. To proactively consider and involve the voices of those whose activities are mined and analyzed –who we refer to as the process minees– we introduce the concept of Participatory Process Mining, an approach in which the process minees are recognized as key stakeholders in shaping the conditions under which transparency about their work is produced and used. We propose a conceptual framework that distinguishes the levels (data, tool, organizational) at which participation can be enabled across the process mining lifecycle, and the degrees of participation that can be realized at each level. Moreover, we outline directions for future research to examine how these forms of participation shape process minee perceptions of transparency and empowerment."
   },
   {
+    "title": "ExOAR: Expert-Guided Object and Activity Recognition from Textual Data",
+    "authors": [
+      "Iris Beerepoot",
+      "Vinicius Stein Dani",
+      "Xixi Lu"
+    ],
+    "year": 2026,
+    "date": "2026/08/02",
+    "venue": "Springer",
+    "type": "Chapter in Book/Report/Conference proceeding",
+    "classification": [
+      "peer-review"
+    ],
+    "doi": "10.1007/978-3-032-18408-5_16",
+    "arxiv": null,
+    "pure_url": null,
+    "repository_url": "https://dspace.library.uu.nl/handle/1874/494051",
+    "pdf": null,
+    "keywords": [],
+    "abstract": "Object-centric process mining requires structured data, but extracting it from unstructured text remains a challenge. We introduce ExOAR (Expert-Guided Object and Activity Recognition), an interactive method that combines large language models (LLMs) with human verification to identify objects and activities from textual data. ExOAR guides users through consecutive stages in which an LLM generates candidate object types, activities, and object instances based on contextual input, such as a user’s profession, and textual data. Users review and refine these suggestions before proceeding to the next stage. Implemented as a practical tool, ExOAR is initially validated through a demonstration and then evaluated with real-world Active Window Tracking data from five users. Our results show that ExOAR can effectively bridge the gap between unstructured textual data and the structured log with clear semantics needed for object-centric process analysis, while it maintains flexibility and human oversight."
+  },
+  {
     "title": "From Prompt to Process: Event Log Extraction From Relational Databases Using Large Language Models",
     "authors": [
       "Vinicius Stein Dani",
@@ -93,6 +115,28 @@
       "relational database"
     ],
     "abstract": "Process mining enables organizations to discover, monitor, and analyze their work processes based on data. A fundamental requirement for initiating a process mining project is the availability of an event log, which is not always readily available. In such cases, extracting an event log typically involves various time-consuming tasks, such as writing custom structured query language (SQL) scripts to extract relevant data into an event log format from a relational database. In this work, we explore the potential of large language models (LLMs) to support event log extraction for process mining by leveraging LLMs’ ability to produce SQL scripts. We evaluate the effectiveness of LLMs in assisting this process and analyze their performance across a range of scenarios. Despite the inherent non-determinism of LLM outputs, our findings highlight the potential of future LLM-assisted tools in automating event log extraction, particularly when provided with the appropriate domain and data knowledge context. The implementation of such tools could democratize access to process mining by reducing the need for specialized technical expertise for producing relational database query scripts and minimizing manual effort."
+  },
+  {
+    "title": "Integrating Wearable Data Into Process Mining: Event, Case and Activity Enrichment",
+    "authors": [
+      "Vinicius Stein Dani",
+      "Xixi Lu",
+      "Iris Beerepoot"
+    ],
+    "year": 2026,
+    "date": "2026/08/02",
+    "venue": "Springer",
+    "type": "Chapter in Book/Report/Conference proceeding",
+    "classification": [
+      "peer-review"
+    ],
+    "doi": "10.1007/978-3-032-18408-5_27",
+    "arxiv": null,
+    "pure_url": null,
+    "repository_url": "https://dspace.library.uu.nl/handle/1874/494055",
+    "pdf": null,
+    "keywords": [],
+    "abstract": "In this short paper, we explore the enrichment of event logs with data from wearable devices. We discuss three approaches: (1) treating wearable data as event attributes, linking them directly to individual events, (2) treating wearable data as case attributes, using aggregated day-level scores, and (3) introducing new events derived from wearable data, such as sleep episodes or physical activities. To illustrate these approaches, we use real-world data from one person, matching health data from a smartwatch with events extracted from a digital calendar application. Finally, we discuss the technical and conceptual challenges involved in integrating wearable data into process mining for personal productivity and well-being."
   },
   {
     "title": "Seeing and Understanding Process Ecosystems: A Case Study on Conference Submission Handling",
